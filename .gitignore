@@ -1,0 +1,52 @@
+# ─── OS FILES ────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─── EDITOR / IDE ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-project
+*.sublime-workspace
+
+# ─── NODE (if ever added) ─────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm
+
+# ─── BUILD OUTPUT ─────────────────────────────────────────────────────────────
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+
+# ─── ENV & SECRETS ───────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── LOGS ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── TEMP FILES ──────────────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
